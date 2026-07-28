@@ -28,8 +28,9 @@
         <h1>Harsh Pawar</h1>
         <p>M.Tech CSE | IIITM Gwalior</p>
         <p class="hero-sub">
-            Focused on Data Structures, Algorithms, Core Computer Science
-            and applied Machine Learning.
+            Systems programming in C++ and applied machine learning.
+            GATE qualified (CSE &amp; Data Science/AI) &middot; Amazon ML Summer School 2026 &middot;
+            paper under review at IEEE/IFIP CNSM 2026.
         </p>
         <button onclick="scrollToContact()">Get in touch</button>
     </section>
@@ -40,8 +41,9 @@
 
         <p>
             I am a Computer Science postgraduate student with a strong foundation in
-            data structures, algorithms, and core computer science subjects. I enjoy
-            solving problems that require analytical thinking and efficient system design.
+            data structures, algorithms, and core computer science subjects, reinforced
+            by two GATE preparation cycles (GATE CSE and GATE Data Science &amp; AI, 2024 and 2025).
+            I enjoy solving problems that require analytical thinking and efficient system design.
         </p>
 
         <p>
@@ -52,9 +54,11 @@
 
         <p>
             I actively work on backend and machine learning oriented projects to apply
-            theoretical concepts in practical scenarios. I am currently seeking
-            software engineering opportunities where I can learn from experienced
-            engineers and contribute to impactful systems.
+            theoretical concepts in practical scenarios &mdash; from a concurrent in-memory
+            key-value store in C++ to fine-tuning transformer models for NLP. My M.Tech
+            thesis looks at cold-start-aware scheduling for serverless edge computing.
+            I am currently seeking software engineering opportunities where I can learn
+            from experienced engineers and contribute to impactful systems.
         </p>
     </section>
 
@@ -63,22 +67,31 @@
         <h2>Technical Skills</h2>
 
         <div class="skill-block">
-            <h3>Programming Languages</h3>
-            <p>C++, Python</p>
+            <h3>Languages</h3>
+            <p>C++, Python, SQL</p>
         </div>
 
         <div class="skill-block">
-            <h3>Machine Learning (Foundational)</h3>
+            <h3>Core CS</h3>
+            <p>Data Structures &amp; Algorithms, OOP, Operating Systems, DBMS, Computer Networks, Distributed Systems</p>
+        </div>
+
+        <div class="skill-block">
+            <h3>Systems</h3>
+            <p>Multithreading, Mutex synchronization, Socket programming (POSIX/TCP), In-memory storage, Persistence</p>
+        </div>
+
+        <div class="skill-block">
+            <h3>Machine Learning</h3>
             <p>
-                Basic understanding of supervised learning concepts such as regression
-                and classification, data preprocessing, model evaluation, and working
-                with structured datasets.
+                PyTorch, HuggingFace Transformers, Transformer fine-tuning, NLP,
+                Deep Learning, Model evaluation (ROUGE)
             </p>
         </div>
-        
+
         <div class="skill-block">
-            <h3>Tools & Platforms</h3>
-            <p>Git, VS Code</p>
+            <h3>Tools &amp; Platforms</h3>
+            <p>Git, Linux, VS Code</p>
         </div>
 
         <div class="skill-block">
@@ -95,12 +108,26 @@
         <h2>Projects</h2>
 
         <div class="project">
-            <h3>In-Memory Key-Value Store (Mini Redis) | C++</h3>
+            <h3>In-Memory Key-Value Store (Mini-Redis) | C++</h3>
             <p>
-                Built a high-performance in-memory key-value store supporting
-                SET, GET and DELETE operations with average O(1) lookup time.
-                Implemented TTL-based key expiry using a min-heap and hash map
-                combination along with append-only persistence for data recovery.
+                A Redis-inspired, multi-threaded in-memory key-value store accessible over TCP,
+                serving concurrent clients with synchronized access, key expiry, and crash-safe
+                persistence. TCP socket server on a thread-per-client model, using std::mutex to
+                synchronize access to the shared store and prevent data races. TTL-based key expiry
+                via a min-heap and hash map with lazy cleanup, plus append-only file (AOF) persistence
+                with replay-on-startup so data survives restarts. Supports SET, GET, DEL, TTL and KEYS
+                over a simple text protocol, testable via nc/telnet.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Fine-Tuning DistilBART for Dialogue Summarization | PyTorch, HuggingFace, NLP</h3>
+            <p>
+                Fine-tuned the DistilBART transformer on the SAMSum dataset for abstractive dialogue
+                summarization. Ran 10+ hyperparameter tuning experiments, improving ROUGE-2 by roughly
+                3x (ROUGE-1: 0.51, ROUGE-2: 0.26, ROUGE-L: 0.41). Built an end-to-end inference pipeline
+                for on-demand summary generation. Co-authored paper submitted to IEEE/IFIP CNSM 2026,
+                currently under review.
             </p>
         </div>
 
@@ -125,7 +152,7 @@
             <p>
                 Indian Institute of Information Technology & Management (IIITM),
                 Gwalior<br>
-                CGPA: 8.55 (2025 – 2027)
+                CGPA: 8.84 (2025 – 2027)
             </p>
         </div>
 
@@ -143,6 +170,29 @@
                 Institute for Excellence in Higher Education (IEHE), Bhopal<br>
                 Percentage: 75.73% (2017 – 2020)
             </p>
+        </div>
+
+        <div class="project">
+            <h3>GATE — Qualified Four Times</h3>
+            <p>
+                Computer Science &amp; Information Technology (2024, 2025)<br>
+                Data Science &amp; Artificial Intelligence (2024, 2025)
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Amazon ML Summer School 2026</h3>
+            <p>Selected through a competitive online assessment.</p>
+        </div>
+
+        <div class="project">
+            <h3>INSPIRE Fellowship</h3>
+            <p>Five-year national scholarship, Department of Science &amp; Technology, Government of India.</p>
+        </div>
+
+        <div class="project">
+            <h3>NPTEL — Foundations of Deep Learning: Concepts and Applications</h3>
+            <p>Elite + Silver certification, Score: 75% (Jan–Apr 2026)</p>
         </div>
     </section>
 
@@ -168,6 +218,13 @@
             LinkedIn:
             <a href="https://www.linkedin.com/in/harsh-pawar-845ab5253/" target="_blank">
                 linkedin.com/in/harsh-pawar
+            </a>
+        </p>
+
+        <p>
+            LeetCode:
+            <a href="https://leetcode.com/u/_harshpawar_/" target="_blank">
+                leetcode.com/u/_harshpawar_
             </a>
         </p>
     </section>
